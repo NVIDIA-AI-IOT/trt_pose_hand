@@ -98,7 +98,6 @@ class preprocessdata:
         org = (50, 50)
         thickness = 2
         fontScale = 0.5
-        no_frames = 4
         if self.prev_queue == [1]* self.num_frames:
             self.text = gesture_type[0]
         elif self.prev_queue == [2]* self.num_frames:
