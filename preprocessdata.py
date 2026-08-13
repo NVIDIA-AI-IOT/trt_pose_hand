@@ -21,6 +21,8 @@ class preprocessdata:
                labels_test
         Output: accuracy - of the model 
         """
+        if len(labels_test) == 0:
+            return 0.0
         predicted = []
         for i in range(len(labels_test)):
             if labels_test[i]==test_predicted[i]:
